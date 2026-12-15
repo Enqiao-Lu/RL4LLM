@@ -1,0 +1,3 @@
+[submodule "TreeRL"]
+	path = TreeRL
+	url = https://github.com/THUDM/TreeRL.git
